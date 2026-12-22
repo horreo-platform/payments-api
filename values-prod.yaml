@@ -1,0 +1,9 @@
+---
+# Read by Argo CD. The pipeline writes `image`; everything else is yours.
+# All options: https://github.com/horreo-platform/platform/blob/main/charts/service/values.yaml
+image:
+  repository: ""
+  digest: ""
+replicas: 1
+env:
+  LOG_LEVEL: info
