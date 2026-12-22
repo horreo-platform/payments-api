@@ -1,4 +1,4 @@
-# Node API service
+# Payments API
 
 A TypeScript HTTP service on the Horreo platform. CI/CD and deployment come from
 [horreo-platform/platform](https://github.com/horreo-platform/platform).
