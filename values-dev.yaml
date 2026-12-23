@@ -3,7 +3,7 @@
 # All options: https://github.com/horreo-platform/platform/blob/main/charts/service/values.yaml
 image:
   repository: "ghcr.io/horreo-platform/payments-api"
-  digest: "sha256:3e86c73c39d9eba437d80823b36e46cb169f7478d15736152622a581c336eb5d"
+  digest: "sha256:3064eea576cdb305c157d910c3bfac34c7713d88edb78b2652693d20a3930e22"
 replicas: 1
 env:
   LOG_LEVEL: debug
